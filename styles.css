@@ -1,0 +1,35 @@
+/* inicio do  Reset mínimo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  color: #111;
+  background: #f5f6f7;
+}
+
+/* fim do reset mínimo */
+
+/* inicio da seção de destaques */
+
+/* grid divisora */
+
+/* Card principal */
+
+/* Cards com foto (coluna da direita) */
+
+/* fim da seção de destaques  */
+
+/* inicio da seção de produtos  */
+
+
+/* Cartão simples */
+
+/* fim da seção de produtos  */
